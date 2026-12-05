@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nicktheros10.github.io/huntleys-lawn-pressure-wash/sitemap.xml
